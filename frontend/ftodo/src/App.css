@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #eeeaea;
+}
+
+.app {
+  width: 450px;
+  margin: 40px auto;
+  background: rgb(250, 245, 245);
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.form {
+  margin-bottom: 25px;
+}
+
+.form input {
+  padding: 8px;
+  width: 230px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 6px;
+}
+
+.form button {
+  padding: 8px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #0066d3;
+}
+
+/* Task Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background: #e9e9e9;
+  padding: 10px;
+  border-bottom: 1px solid #e8dede;
+  color: #444;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Buttons inside table */
+td button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+td button:first-child {
+  background: #28a745;
+  color: white;
+}
+
+td button:first-child:hover {
+  background: #218838;
+}
+
+td button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+td button:last-child:hover {
+  background: #b52434;
+}
+
+p {
+  color: #777;
+}
+
+
